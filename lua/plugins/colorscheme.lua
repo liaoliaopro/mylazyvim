@@ -8,7 +8,7 @@ return {
   -- add nordic
   { "AlexvZyl/nordic.nvim" },
 
-  -- Configure LazyVim to load gruvbox
+  -- Configure LazyVim colorscheme
   {
     "LazyVim/LazyVim",
     opts = {

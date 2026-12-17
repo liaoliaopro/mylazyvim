@@ -1,16 +1,12 @@
 return {
   {
     "nvim-treesitter/nvim-treesitter",
-    opts = function(_, opts)
-      vim.list_extend(opts.ensure_installed, {
-        "toml",
-        "svelte",
+    opts = {
+      ensure_installed = {
         "css",
-        "http",
-        "json",
         "proto",
         "hurl",
-      })
-    end,
+      },
+    },
   },
 }

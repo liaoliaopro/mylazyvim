@@ -25,12 +25,12 @@ return {
   },
   keys = {
     -- Run API request
-    { "<leader>hA", "<cmd>HurlRunner<CR>", desc = "Run All requests" },
-    { "<leader>ha", "<cmd>HurlRunnerAt<CR>", desc = "Run Api request" },
-    { "<leader>he", "<cmd>HurlRunnerToEntry<CR>", desc = "Run Api request to entry" },
-    { "<leader>hm", "<cmd>HurlToggleMode<CR>", desc = "Hurl Toggle Mode" },
-    { "<leader>hv", "<cmd>HurlVerbose<CR>", desc = "Run Api in verbose mode" },
+    { "<leader>hA", "<cmd>HurlRunner<CR>", desc = "Run All requests", ft = "hurl" },
+    { "<leader>ha", "<cmd>HurlRunnerAt<CR>", desc = "Run Api request", ft = "hurl" },
+    { "<leader>he", "<cmd>HurlRunnerToEntry<CR>", desc = "Run Api request to entry", ft = "hurl" },
+    { "<leader>hm", "<cmd>HurlToggleMode<CR>", desc = "Hurl Toggle Mode", ft = "hurl" },
+    { "<leader>hv", "<cmd>HurlVerbose<CR>", desc = "Run Api in verbose mode", ft = "hurl" },
     -- Run Hurl request in visual mode
-    -- { "<leader>h", ":HurlRunner<CR>", desc = "Hurl Runner", mode = "v" },
+    -- { "<leader>h", ":HurlRunner<CR>", desc = "Hurl Runner", mode = "v", ft = "hurl" },
   },
 }
